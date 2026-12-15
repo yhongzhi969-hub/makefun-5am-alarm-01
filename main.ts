@@ -1,4 +1,5 @@
-// 5:00 A.M. The alarm clock has been preparing for this all night.
+// 5:00 A.M. The alarm clock has been preparing for this all night,
+// and it would like a little credit for the performance.
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
